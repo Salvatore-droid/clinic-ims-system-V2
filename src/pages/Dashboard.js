@@ -1,8 +1,8 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
 import { StatCard, Card, Badge, Avatar, Button, ProgressBar, SectionHeader } from '../components/UI';
-import { Users, Calendar, CreditCard, TrendingUp, Sparkles, ChevronRight, AlertTriangle, Clock, Star, CheckCircle } from 'lucide-react';
-import { AreaChart, Area, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, BarChart, Bar } from 'recharts';
+import { Users, Calendar, CreditCard, TrendingUp, Sparkles, ChevronRight } from 'lucide-react';
+import { AreaChart, Area, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
 import { mockClients, mockAppointments, analyticsData, aiInsights, mockBilling } from '../data/mockData';
 
 const CT = ({ active, payload, label }) => {

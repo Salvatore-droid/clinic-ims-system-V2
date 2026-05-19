@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Card, Badge, Button, Avatar, Modal, Select, Input, SectionHeader, TableWrapper, Th, Td } from '../components/UI';
+import { Card, Badge, Button, Avatar, Modal, Select, Input, TableWrapper, Th, Td } from '../components/UI';
 import { mockAppointments } from '../data/mockData';
 import { Plus, Clock, Video, MapPin, ChevronLeft, ChevronRight } from 'lucide-react';
 

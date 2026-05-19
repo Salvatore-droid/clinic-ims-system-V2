@@ -3,9 +3,8 @@ import { currentClient, portalAppointments, portalCarePlan, portalProgress, port
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
 import {
   Stethoscope, LayoutDashboard, Calendar, Target, CreditCard,
-  MessageSquare, BookOpen, User, LogOut, Bell, Send, CheckCheck,
-  Check, ChevronRight, CheckCircle, Clock, Circle, X, Menu,
-  TrendingDown, Activity, Sparkles, Loader, Bot, ChevronDown
+  MessageSquare, BookOpen, User, LogOut, Send,  ChevronRight, CheckCircle, Clock, Circle, Menu,
+  Activity
 } from 'lucide-react';
 
 // ─── Shared styles ───────────────────────────────────────────────────────────

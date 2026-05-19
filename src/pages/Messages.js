@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Card, Badge, Button, Avatar, Modal, Select } from '../components/UI';
 import { mockMessages, mockClients } from '../data/mockData';
-import { MessageSquare, Send, Smartphone, Phone, Plus, CheckCheck, Check, Bell, Sparkles } from 'lucide-react';
+import { Send, Smartphone, Phone, Plus, CheckCheck, Check, Bell, Sparkles } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 const templates=[

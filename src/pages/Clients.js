@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
-import { Card, Badge, Button, Avatar, Modal, Input, Select, TableWrapper, Th, Td, SectionHeader } from '../components/UI';
-import { Search, Plus, Phone, Mail, ChevronRight, Download, Sparkles, X, Filter } from 'lucide-react';
+import { Badge, Button, Avatar, Modal, Input, Select, TableWrapper, Th, Td } from '../components/UI';
+import { Search, Plus, Phone, Mail, ChevronRight, Download, Sparkles } from 'lucide-react';
 import { mockClients } from '../data/mockData';
 
 const statusV = { Active:'success', Inactive:'default' };

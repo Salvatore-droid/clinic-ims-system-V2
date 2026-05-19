@@ -22,7 +22,7 @@ export default function Sidebar() {
   // Close sidebar on mobile when page changes
   useEffect(() => {
     if (window.innerWidth <= 768) setSidebarOpen(false);
-  }, [activePage]);
+  }, [activePage, setSidebarOpen]);
 
   // Close on outside click (mobile)
   const handleBackdropClick = () => setSidebarOpen(false);
